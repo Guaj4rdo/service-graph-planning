@@ -1,0 +1,223 @@
+{
+  "_docs": {
+    "_about": "Guía de colores semánticos para crear temas en Noted",
+    "colors": {
+      "primary":      "Color principal de texto y elementos destacados",
+      "muted":        "Texto secundario, bordes suaves, labels",
+      "base":         "Fondo general de la app",
+      "canvas":       "Fondo blanco del lienzo de dibujo",
+      "panel":        "Fondo de paneles oscuros (topbar, toolbar, sidebar)",
+      "on-panel":     "Texto sobre paneles oscuros (contraste con 'panel')",
+      "accent":       "Color de acento: selección, enlaces, elementos activos",
+      "accent-soft":  "Versión suave del acento (hover, badges)",
+      "muted-accent": "Acento apagado, decorativo",
+      "success":      "Indicador positivo (guardado, confirmación)",
+      "warning":      "Indicador de precaución (alertas, tags)",
+      "warning-soft": "Versión suave de warning (fondos, badges)",
+      "danger":       "Error, eliminar, acciones destructivas",
+      "pop":          "Color llamativo para resaltar (rosa, highlights)",
+      "pop-soft":     "Versión suave de pop (fondos decorativos)",
+      "shadow-color": "Color de la sombra decorativa detrás de las tarjetas"
+    },
+    "semantic": {
+      "background":         "→ Fondo de la app (generalmente = base)",
+      "foreground":         "→ Color principal de texto (generalmente = primary)",
+      "card-bg":            "→ Fondo de la tarjeta/card (canvas o panel)",
+      "card-border":        "→ Borde lateral de la tarjeta",
+      "topbar-bg":          "→ Fondo del header superior",
+      "topbar-text":        "→ Texto principal del header",
+      "topbar-text-muted":  "→ Texto secundario/apagado del header",
+      "topbar-border":      "→ Borde inferior del header",
+      "sidebar-bg":         "→ Fondo del panel lateral (sidebar)",
+      "sidebar-text":       "→ Texto principal del sidebar",
+      "sidebar-text-muted": "→ Texto secundario/apagado del sidebar (labels, iconos)",
+      "sidebar-text-active":"→ Texto del item activo/seleccionado en sidebar",
+      "sidebar-hover":      "→ Fondo al hacer hover sobre un item del sidebar",
+      "sidebar-border":     "→ Borde/separador del sidebar",
+      "toolbar-bg":         "→ Fondo de la barra de herramientas de dibujo",
+      "toolbar-text":       "→ Texto principal en la barra de herramientas",
+      "toolbar-text-muted": "→ Texto secundario en la barra de herramientas",
+      "toolbar-border":     "→ Borde superior de la toolbar",
+      "content-bg":          "→ Fondo del área de contenido (settings, páginas)",
+      "content-text":        "→ Texto principal en área de contenido",
+      "content-text-muted":  "→ Texto secundario en área de contenido",
+      "canvas-bg":          "→ Fondo del area de dibujo",
+      "selection":          "→ Color de selección (marquee, handles)"
+    },
+    "drawing": {
+      "defaultColor": "Color del lápiz por defecto al abrir una nota",
+      "penColors":    "Lista de colores rápidos en la barra (color: ref a 'colors', label: nombre visible)"
+    }
+  },
+
+  "defaultTheme": "lilac",
+  "themes": {
+    "lilac": {
+      "name": "Lilac",
+      "colors": {
+        "primary":      "#e8d8ff",
+        "muted":        "#4c3a70",
+        "base":         "#000000",
+        "canvas":       "#f5f0ff",
+        "panel":        "#b58fff",
+        "on-panel":     "#e8d8ff",
+        "accent":       "#b58fff",
+        "accent-soft":  "#c9a8ff",
+        "muted-accent": "#c79aff",
+        "success":      "#a8e6cf",
+        "warning":      "#d8b4ff",
+        "warning-soft": "#e6d1ff",
+        "danger":       "#ff6f9b",
+        "pop":          "#ff8cb3",
+        "pop-soft":     "#f0e0ff",
+        "shadow-color": "#4c3a70"
+      },
+      "semantic": {
+        "background": "base",
+        "foreground": "primary",
+        "card-bg": "panel",
+        "card-border": "accent",
+        "topbar-bg": "base",
+        "topbar-text": "on-panel",
+        "topbar-text-muted": "muted",
+        "topbar-border": "muted",
+        "sidebar-bg": "base",
+        "sidebar-text": "pop-soft",
+        "sidebar-text-muted": "pop-soft",
+        "sidebar-text-active": "accent-soft",
+        "sidebar-hover": "muted",
+        "sidebar-border": "muted",
+        "toolbar-bg": "base",
+        "toolbar-text": "on-panel",
+        "toolbar-text-muted": "accent-soft",
+        "toolbar-border": "muted",
+        "content-bg": "base",
+        "content-text": "primary",
+        "content-text-muted": "muted",
+        "canvas-bg": "canvas",
+        "selection": "accent"
+      },
+      "drawing": {
+        "defaultColor": "muted",
+        "penColors": [
+          { "color": "muted", "label": "Oscuro" },
+          { "color": "danger", "label": "Rosa" },
+          { "color": "accent", "label": "Lila" },
+          { "color": "success", "label": "Menta" }
+        ]
+      }
+    },
+
+    "midnight": {
+      "name": "Midnight",
+      "colors": {
+        "primary":      "#E8E8F0",
+        "muted":        "#9090B0",
+        "base":         "#0D0D1A",
+        "canvas":       "#F0F0F8",
+        "panel":        "#1E1E36",
+        "on-panel":     "#E8E8F0",
+        "accent":       "#4F7CFF",
+        "accent-soft":  "#6B7FFF",
+        "muted-accent": "#9B6DFF",
+        "success":      "#4DE8D0",
+        "warning":      "#FF9F43",
+        "warning-soft": "#3C3050",
+        "danger":       "#FF4466",
+        "pop":          "#FF6B9D",
+        "pop-soft":     "#FF8EC4",
+        "shadow-color": "#2A3558"
+      },
+      "semantic": {
+        "background": "base",
+        "foreground": "primary",
+        "card-bg": "panel",
+        "card-border": "accent",
+        "topbar-bg": "panel",
+        "topbar-text": "on-panel",
+        "topbar-text-muted": "muted",
+        "topbar-border": "muted",
+        "sidebar-bg": "panel",
+        "sidebar-text": "on-panel",
+        "sidebar-text-muted": "muted",
+        "sidebar-text-active": "accent-soft",
+        "sidebar-hover": "muted",
+        "sidebar-border": "muted",
+        "toolbar-bg": "panel",
+        "toolbar-text": "on-panel",
+        "toolbar-text-muted": "muted",
+        "toolbar-border": "muted",
+        "content-bg": "base",
+        "content-text": "primary",
+        "content-text-muted": "primary",
+        "canvas-bg": "canvas",
+        "selection": "accent"
+      },
+      "drawing": {
+        "defaultColor": "panel",
+        "penColors": [
+          { "color": "panel", "label": "Oscuro" },
+          { "color": "pop", "label": "Rosa" },
+          { "color": "accent", "label": "Azul" },
+          { "color": "success", "label": "Cyan" }
+        ]
+      }
+    },
+
+    "sunset": {
+      "name": "Sunset",
+      "colors": {
+        "primary":      "#3D2B1F",
+        "muted":        "#6B5A4A",
+        "base":         "#FFF5E6",
+        "canvas":       "#FFFAF2",
+        "panel":        "#8C7B6B",
+        "on-panel":     "#FFFAF2",
+        "accent":       "#D4644A",
+        "accent-soft":  "#F4A583",
+        "muted-accent": "#D4918E",
+        "success":      "#8BA888",
+        "warning":      "#E8A940",
+        "warning-soft": "#FFF0D6",
+        "danger":       "#D4644A",
+        "pop":          "#C4785B",
+        "pop-soft":     "#F4A583",
+        "shadow-color": "#FFD6B8"
+      },
+      "semantic": {
+        "background": "base",
+        "foreground": "primary",
+        "card-bg": "canvas",
+        "card-border": "accent-soft",
+        "topbar-bg": "panel",
+        "topbar-text": "on-panel",
+        "topbar-text-muted": "muted",
+        "topbar-border": "muted",
+        "sidebar-bg": "panel",
+        "sidebar-text": "on-panel",
+        "sidebar-text-muted": "muted",
+        "sidebar-text-active": "accent-soft",
+        "sidebar-hover": "muted",
+        "sidebar-border": "muted",
+        "toolbar-bg": "muted",
+        "toolbar-text": "on-panel",
+        "toolbar-text-muted": "accent-soft",
+        "toolbar-border": "muted",
+        "content-bg": "base",
+        "content-text": "primary",
+        "content-text-muted": "muted",
+        "canvas-bg": "canvas",
+        "selection": "accent"
+      },
+      "drawing": {
+        "defaultColor": "primary",
+        "penColors": [
+          { "color": "primary", "label": "Marron" },
+          { "color": "accent", "label": "Terracota" },
+          { "color": "muted-accent", "label": "Rosa" },
+          { "color": "success", "label": "Verde" }
+        ]
+      }
+    }
+  }
+}

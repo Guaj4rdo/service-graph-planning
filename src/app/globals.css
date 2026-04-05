@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+/* ==============================================
+   Color palette — driven by src/lib/palette.json
+   Color names are functional, not visual:
+     primary, muted, base, canvas, panel, etc.
+   ============================================== */
+
+:root {
+  /* Functional palette — Lilac (default) */
+  --primary: #e8d8ff;
+  --muted: #4c3a70;
+  --base: #000000;
+  --canvas: #f5f0ff;
+  --panel: #4c3a70;
+  --on-panel: #e8d8ff;
+  --accent: #b58fff;
+  --accent-soft: #c9a8ff;
+  --muted-accent: #c79aff;
+  --success: #a8e6cf;
+  --warning: #d8b4ff;
+  --warning-soft: #e6d1ff;
+  --danger: #ff6f9b;
+  --pop: #ff8cb3;
+  --pop-soft: #f0e0ff;
+  --shadow-color: #4c3a70;
+
+  /* Semantic */
+  --background: var(--base);
+  --foreground: var(--primary);
+  --card-bg: var(--panel);
+  --card-border: var(--accent);
+  --topbar-bg: var(--panel);
+  --topbar-text: var(--on-panel);
+  --topbar-text-muted: var(--muted);
+  --topbar-border: var(--muted);
+  --sidebar-bg: var(--panel);
+  --sidebar-text: var(--on-panel);
+  --sidebar-text-muted: var(--muted);
+  --sidebar-text-active: var(--accent-soft);
+  --sidebar-hover: var(--muted);
+  --sidebar-border: var(--muted);
+  --toolbar-bg: var(--muted);
+  --toolbar-text: var(--on-panel);
+  --toolbar-text-muted: var(--accent-soft);
+  --toolbar-border: var(--muted);
+  --content-bg: var(--base);
+  --content-text: var(--primary);
+  --content-text-muted: var(--muted);
+  --canvas-bg: var(--canvas);
+  --selection: var(--accent);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --color-base: var(--base);
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-on-panel: var(--on-panel);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-muted-accent: var(--muted-accent);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-pop: var(--pop);
+  --color-pop-soft: var(--pop-soft);
+  --color-shadow-color: var(--shadow-color);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+  --color-topbar-bg: var(--topbar-bg);
+  --color-topbar-text: var(--topbar-text);
+  --color-topbar-text-muted: var(--topbar-text-muted);
+  --color-topbar-border: var(--topbar-border);
+  --color-sidebar-bg: var(--sidebar-bg);
+  --color-sidebar-text: var(--sidebar-text);
+  --color-sidebar-text-muted: var(--sidebar-text-muted);
+  --color-sidebar-text-active: var(--sidebar-text-active);
+  --color-sidebar-hover: var(--sidebar-hover);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-toolbar-bg: var(--toolbar-bg);
+  --color-toolbar-text: var(--toolbar-text);
+  --color-toolbar-text-muted: var(--toolbar-text-muted);
+  --color-toolbar-border: var(--toolbar-border);
+  --color-content-bg: var(--content-bg);
+  --color-content-text: var(--content-text);
+  --color-content-text-muted: var(--content-text-muted);
+  --color-canvas-bg: var(--canvas-bg);
+  --color-selection: var(--selection);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
